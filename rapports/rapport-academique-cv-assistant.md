@@ -3,7 +3,7 @@
 **Plateforme Intelligente d'Adaptation Contextuelle de Curriculum Vitae assistée par Modèle de Langage (LLM)**
 
 * **Lien de Déploiement en Production :** [https://cvassistant-eight.vercel.app/](https://cvassistant-eight.vercel.app/)
-* **Dépôt Source Officiel :** [GitHub - farahbounawara2-ops/CV_ASSISTANT](https://github.com/farahbounawara2-ops/CV_ASSISTANT.git)
+* **Dépôt Source Officiel :** [GitHub - farahbounawara2-ops/CV_ASSISTANT](https://github.com/lotfinnefti12/CV_AI_ASSISTANT.git)
 * **Date :** Novembre 2026
 * **Cadre Technologique :** Next.js 16 (App Router, Turbopack), TypeScript, Tailwind CSS, Google Gemini API (`@google/genai`), `@react-pdf/renderer`.
 
